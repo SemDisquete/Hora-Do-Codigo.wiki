@@ -1,4 +1,4 @@
-**Tópicos a serem estudados.**
+## Tópicos de Estudo.
 
 1. [Introdução](http://pt.discovermeteor.com/chapters/introduction/)
 
