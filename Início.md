@@ -1,3 +1,3 @@
-Plataforma de estudo do Sem Disquete.
+**Tecnologias**
 
-**Tópicos**
+* [Meteor Framework](https://github.com/SemDisquete/Hora-Do-Codigo/wiki/Meteor-Framework)
