@@ -1,5 +1,5 @@
 ## Tópicos de Estudo.
-<h2>[LIVRO] (http://pt.discovermeteor.com/)</h2>
+<h2> <a href="http://pt.discovermeteor.com/">LIVRO</a></h2>
 
 1. <strike>[Introdução](http://pt.discovermeteor.com/chapters/introduction/)</strike>
 
