@@ -1,8 +1,8 @@
 ## Tópicos de Estudo.
 
-1. [Introdução](http://pt.discovermeteor.com/chapters/introduction/)
+1. <strike>[Introdução](http://pt.discovermeteor.com/chapters/introduction/)</strike>
 
-2. [Começando com Meteor](http://pt.discovermeteor.com/chapters/getting-started/)
+2. <strike>[Começando com Meteor](http://pt.discovermeteor.com/chapters/getting-started/)</strike>
 
 3. [Deployment](http://pt.discovermeteor.com/chapters/deploying/)
 
